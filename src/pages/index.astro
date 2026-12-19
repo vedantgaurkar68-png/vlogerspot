@@ -1,99 +1,300 @@
 ---
 import "../styles/global.css";
+
+const email = "talentbridgeconsultancytalentb@gmail.com";
+const phone = "+918432512370";
+const displayPhone = "+91 84325 12370";
+const whatsapp = "https://wa.me/918432512370";
 ---
 
 <!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width" />
-    <meta name="theme-color" content="#0b1730" />
-    <title>Vlogerspot | Career Opportunities</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#09172b" />
+
     <meta
       name="description"
-      content="Discover career opportunities and career guidance with Vlogerspot."
+      content="TalentBridge connects job seekers with career opportunities and supports employers with recruitment services and talent connections."
     />
+
+    <meta
+      name="keywords"
+      content="TalentBridge, job consultancy, recruitment, career opportunities, job placement, Sangli"
+    />
+
+    <meta property="og:title" content="TalentBridge | Connecting Talent With Opportunities" />
+    <meta
+      property="og:description"
+      content="Discover career possibilities and connect with TalentBridge."
+    />
+    <meta property="og:type" content="website" />
+
+    <title>TalentBridge | Connecting Talent With Opportunities</title>
   </head>
 
   <body>
-    <main class="hero" id="top">
+    <main id="top" class="site-shell">
+
+      <!-- NAVIGATION -->
+
       <header class="navbar">
-        <a class="brand" href="#top">
-          <span class="brand-icon">V</span>
-          <span>Vloger<span class="brand-highlight">spot</span></span>
+
+        <a class="brand" href="#top" aria-label="TalentBridge home">
+
+          <span class="brand-icon">T</span>
+
+          <span class="brand-name">
+            Talent<span>Bridge</span>
+          </span>
+
         </a>
 
-        <span class="nav-location">Your Career. Your Future.</span>
+        <div class="nav-right">
+
+          <span class="nav-tag">
+            CAREERS · CONNECTIONS · GROWTH
+          </span>
+
+          <a class="nav-cta" href={`tel:${phone}`}>
+            Call us <span>↗</span>
+          </a>
+
+        </div>
+
       </header>
 
-      <section class="hero-content">
-        <div class="hero-text">
+
+      <!-- HERO SECTION -->
+
+      <section class="hero">
+
+        <div class="hero-copy">
+
           <div class="eyebrow">
+
             <span class="status-dot"></span>
-            YOUR CAREER JOURNEY STARTS HERE
+
+            YOUR NEXT STEP STARTS HERE
+
           </div>
+
 
           <h1>
-            Discover Your<br />
-            <span>Next Opportunity.</span>
+            Connecting Talent
+            <span>With Opportunities.</span>
           </h1>
 
-          <p>
-            Explore new possibilities, discover career opportunities,
-            and take the next step towards your professional future
-            with Vlogerspot.
+
+          <p class="hero-description">
+
+            Discover career possibilities and build meaningful
+            professional connections.
+
+            TalentBridge brings job seekers and employers closer
+            through recruitment support and career guidance.
+
           </p>
 
-          <div class="hero-buttons">
-            <a href="mailto:contact@vlogerspot.com" class="primary-btn">
-              Get in Touch <span>↗</span>
+
+          <div class="hero-actions">
+
+            <a
+              class="button button-primary"
+              href={`mailto:${email}?subject=Job%20Enquiry`}
+            >
+              Find opportunities <span>↗</span>
             </a>
-            <a href="#top" class="secondary-btn">
-              Discover Vlogerspot
+
+            <a
+              class="button button-secondary"
+              href={`mailto:${email}?subject=Employer%20Enquiry`}
+            >
+              Hire talent
             </a>
+
           </div>
 
-          <div class="hero-note">
-            <span class="note-line"></span>
-            CONNECTING AMBITION WITH OPPORTUNITY
+
+          <div class="hero-footnote">
+
+            <span class="footnote-line"></span>
+
+            PEOPLE FIRST. OPPORTUNITY ALWAYS.
+
           </div>
+
         </div>
 
-        <div class="hero-visual">
-          <div class="visual-glow"></div>
 
-          <div class="main-card">
-            <div class="card-top">
-              <span class="card-label">YOUR FUTURE</span>
-              <span class="card-symbol">✦</span>
+        <!-- RIGHT SIDE VISUAL -->
+
+        <div class="hero-art">
+
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+
+
+          <div class="opportunity-card">
+
+            <div class="card-heading">
+
+              <span>THE NEXT CHAPTER</span>
+
+              <span class="sparkle">✦</span>
+
             </div>
 
-            <div class="visual-icon">↗</div>
 
-            <h2>Make Your<br />Next Move.</h2>
+            <div class="card-mark">
 
-            <p>Every opportunity begins with a step.</p>
+              <span></span>
+              <span></span>
+              <span></span>
+
+            </div>
+
+
+            <p class="card-kicker">
+              YOUR POTENTIAL
+            </p>
+
+
+            <h2>
+              Your next<br />
+              opportunity<br />
+              starts here.
+            </h2>
+
+
+            <p class="card-description">
+
+              Connect with possibilities.
+              Take the next step in your career.
+
+            </p>
+
+
+            <div class="card-divider"></div>
+
 
             <div class="card-bottom">
-              <span>VLOGERSPOT</span>
-              <span>01 / 01</span>
+
+              <span>TALENTBRIDGE</span>
+
+              <span>01 — 01</span>
+
             </div>
+
           </div>
 
-          <div class="floating-card">
-            <span class="floating-icon">✦</span>
-            <div>
-              <strong>New Possibilities</strong>
-              <small>Start exploring</small>
-            </div>
+
+          <!-- FLOATING CARD -->
+
+          <div class="floating-note">
+
+            <span class="note-icon">✦</span>
+
+            <span>
+
+              <strong>New possibilities</strong>
+
+              <small>Start with a conversation</small>
+
+            </span>
+
           </div>
+
+
+          <div class="visual-caption">
+
+            BRINGING PEOPLE AND OPPORTUNITIES TOGETHER
+
+          </div>
+
         </div>
+
       </section>
 
-      <footer class="hero-footer">
-        <span>© 2026 Vlogerspot</span>
-        <span>BUILDING TOMORROW, TOGETHER.</span>
+
+      <!-- CONTACT SECTION -->
+
+      <section class="contact-strip" id="contact">
+
+        <div class="contact-intro">
+
+          <span class="contact-label">
+            LET'S CONNECT
+          </span>
+
+          <h2>
+            Your next opportunity could start with a conversation.
+          </h2>
+
+        </div>
+
+
+        <div class="contact-details">
+
+          <a href={`tel:${phone}`} class="contact-item">
+
+            <span class="contact-icon">☎</span>
+
+            <span>
+              <small>CALL US</small>
+              <strong>{displayPhone}</strong>
+            </span>
+
+          </a>
+
+
+          <a href={whatsapp} target="_blank" rel="noopener noreferrer" class="contact-item">
+
+            <span class="contact-icon">↗</span>
+
+            <span>
+              <small>WHATSAPP</small>
+              <strong>Chat with us</strong>
+            </span>
+
+          </a>
+
+
+          <a href={`mailto:${email}`} class="contact-item">
+
+            <span class="contact-icon">✉</span>
+
+            <span>
+              <small>EMAIL US</small>
+              <strong>{email}</strong>
+            </span>
+
+          </a>
+
+        </div>
+
+      </section>
+
+
+      <!-- FOOTER -->
+
+      <footer class="footer">
+
+        <a class="footer-brand" href="#top">
+          Talent<span>Bridge</span>
+        </a>
+
+        <span class="footer-location">
+          Serving candidates and employers in Sangli
+        </span>
+
+        <span class="copyright">
+          © 2026 TalentBridge. All rights reserved.
+        </span>
+
       </footer>
+
     </main>
   </body>
 </html>
