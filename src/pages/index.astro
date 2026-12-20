@@ -3,8 +3,6 @@ import "../styles/global.css";
 
 const email = "talentbridgeconsultancytalentb@gmail.com";
 const phone = "+918432512370";
-const displayPhone = "+91 84325 12370";
-const whatsapp = "https://wa.me/918432512370";
 ---
 
 <!doctype html>
@@ -12,290 +10,490 @@ const whatsapp = "https://wa.me/918432512370";
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#09172b" />
-	<meta name="google-site-verification" content="SzZXyI6tPjIciCPyZfP4A0xSD_SJWB_KPhpXpjm0avw" />
+    <meta name="theme-color" content="#12366b" />
 
     <meta
       name="description"
-      content="TalentBridge connects job seekers with career opportunities and supports employers with recruitment services and talent connections."
+      content="TalentBridge is the online platform representing Pravin Manpower Solution, Solapur, Maharashtra. Connecting talent with opportunities."
     />
 
     <meta
-      name="keywords"
-      content="TalentBridge, job consultancy, recruitment, career opportunities, job placement, Sangli"
+      property="og:title"
+      content="TalentBridge | Connecting Talent With Opportunities"
     />
 
-    <meta property="og:title" content="TalentBridge | Connecting Talent With Opportunities" />
     <meta
       property="og:description"
-      content="Discover career possibilities and connect with TalentBridge."
+      content="An online recruitment platform representing Pravin Manpower Solution."
     />
+
     <meta property="og:type" content="website" />
 
-    <title>TalentBridge | Connecting Talent With Opportunities</title>
+    <title>TalentBridge | Pravin Manpower Solution</title>
   </head>
 
   <body>
-    <main id="top" class="site-shell">
+    <main class="page-shell" id="top">
 
-      <!-- NAVIGATION -->
-
-      <header class="navbar">
-
-        <a class="brand" href="#top" aria-label="TalentBridge home">
-
-          <span class="brand-icon">T</span>
-
-          <span class="brand-name">
-            Talent<span>Bridge</span>
+      <!-- TOP GOVERNANCE-STYLE BAR -->
+      <div class="top-strip">
+        <div class="container top-strip-inner">
+          <span data-i18n="topLabel">
+            Recruitment & Manpower Services
           </span>
 
-        </a>
-
-        <div class="nav-right">
-
-          <span class="nav-tag">
-            CAREERS · CONNECTIONS · GROWTH
+          <span data-i18n="privateLabel">
+            Independent Private Consultancy
           </span>
+        </div>
+      </div>
 
-          <a class="nav-cta" href={`tel:${phone}`}>
-            Call us <span>↗</span>
+      <!-- HEADER -->
+      <header class="main-header">
+        <div class="container header-inner">
+
+          <a href="#top" class="brand">
+            <span class="brand-symbol">T</span>
+
+            <span class="brand-text">
+              <strong>TalentBridge</strong>
+              <small data-i18n="brandSub">
+                Connecting Talent With Opportunities
+              </small>
+            </span>
           </a>
 
-        </div>
+          <div class="header-actions">
 
+            <label class="language-label" for="languageSelect"
+              data-i18n="languageLabel">
+              Select Language
+            </label>
+
+            <select id="languageSelect" aria-label="Select language">
+              <option value="en">English</option>
+              <option value="hi">हिन्दी</option>
+              <option value="mr">मराठी</option>
+            </select>
+
+            <a class="header-contact" href={`tel:${phone}`}>
+              <span aria-hidden="true">☎</span>
+              <span data-i18n="contactButton">Contact</span>
+            </a>
+
+          </div>
+        </div>
       </header>
 
+      <!-- ORGANISATION INFORMATION BAR -->
+      <section class="organisation-bar">
+        <div class="container organisation-inner">
 
-      <!-- HERO SECTION -->
-
-      <section class="hero">
-
-        <div class="hero-copy">
-
-          <div class="eyebrow">
-
-            <span class="status-dot"></span>
-
-            YOUR NEXT STEP STARTS HERE
-
-          </div>
-
-
-          <h1>
-            Connecting Talent
-            <span>With Opportunities.</span>
-          </h1>
-
-
-          <p class="hero-description">
-
-            Discover career possibilities and build meaningful
-            professional connections.
-
-            TalentBridge brings job seekers and employers closer
-            through recruitment support and career guidance.
-
-          </p>
-
-
-          <div class="hero-actions">
-
-            <a
-              class="button button-primary"
-              href={`mailto:${email}?subject=Job%20Enquiry`}
-            >
-              Find opportunities <span>↗</span>
-            </a>
-
-            <a
-              class="button button-secondary"
-              href={`mailto:${email}?subject=Employer%20Enquiry`}
-            >
-              Hire talent
-            </a>
-
-          </div>
-
-
-          <div class="hero-footnote">
-
-            <span class="footnote-line"></span>
-
-            PEOPLE FIRST. OPPORTUNITY ALWAYS.
-
-          </div>
-
-        </div>
-
-
-        <!-- RIGHT SIDE VISUAL -->
-
-        <div class="hero-art">
-
-          <div class="orbit orbit-one"></div>
-          <div class="orbit orbit-two"></div>
-
-
-          <div class="opportunity-card">
-
-            <div class="card-heading">
-
-              <span>THE NEXT CHAPTER</span>
-
-              <span class="sparkle">✦</span>
-
-            </div>
-
-
-            <div class="card-mark">
-
-              <span></span>
-              <span></span>
-              <span></span>
-
-            </div>
-
-
-            <p class="card-kicker">
-              YOUR POTENTIAL
-            </p>
-
-
-            <h2>
-              Your next<br />
-              opportunity<br />
-              starts here.
-            </h2>
-
-
-            <p class="card-description">
-
-              Connect with possibilities.
-              Take the next step in your career.
-
-            </p>
-
-
-            <div class="card-divider"></div>
-
-
-            <div class="card-bottom">
-
-              <span>TALENTBRIDGE</span>
-
-              <span>01 — 01</span>
-
-            </div>
-
-          </div>
-
-
-          <!-- FLOATING CARD -->
-
-          <div class="floating-note">
-
-            <span class="note-icon">✦</span>
-
-            <span>
-
-              <strong>New possibilities</strong>
-
-              <small>Start with a conversation</small>
-
+          <div>
+            <span class="organisation-label" data-i18n="operatedBy">
+              OPERATED BY
             </span>
 
+            <strong>Pravin Manpower Solution</strong>
           </div>
 
-
-          <div class="visual-caption">
-
-            BRINGING PEOPLE AND OPPORTUNITIES TOGETHER
-
-          </div>
-
-        </div>
-
-      </section>
-
-
-      <!-- CONTACT SECTION -->
-
-      <section class="contact-strip" id="contact">
-
-        <div class="contact-intro">
-
-          <span class="contact-label">
-            LET'S CONNECT
+          <span class="organisation-location">
+            <span aria-hidden="true">⌖</span>
+            <span data-i18n="location">Solapur, Maharashtra</span>
           </span>
 
-          <h2>
-            Your next opportunity could start with a conversation.
-          </h2>
-
         </div>
-
-
-        <div class="contact-details">
-
-          <a href={`tel:${phone}`} class="contact-item">
-
-            <span class="contact-icon">☎</span>
-
-            <span>
-              <small>CALL US</small>
-              <strong>{displayPhone}</strong>
-            </span>
-
-          </a>
-
-
-          <a href={whatsapp} target="_blank" rel="noopener noreferrer" class="contact-item">
-
-            <span class="contact-icon">↗</span>
-
-            <span>
-              <small>WHATSAPP</small>
-              <strong>Chat with us</strong>
-            </span>
-
-          </a>
-
-
-          <a href={`mailto:${email}`} class="contact-item">
-
-            <span class="contact-icon">✉</span>
-
-            <span>
-              <small>EMAIL US</small>
-              <strong>{email}</strong>
-            </span>
-
-          </a>
-
-        </div>
-
       </section>
 
+      <!-- HERO -->
+      <section class="hero-section">
+        <div class="container hero-grid">
+
+          <div class="hero-content">
+
+            <div class="hero-tag">
+              <span class="tag-line"></span>
+              <span data-i18n="heroTag">
+                YOUR CAREER. YOUR OPPORTUNITY.
+              </span>
+            </div>
+
+            <h1 data-i18n="heroTitle">
+              Connecting Talent
+              <span>With Opportunities.</span>
+            </h1>
+
+            <p class="hero-description" data-i18n="heroDescription">
+              TalentBridge is a digital platform representing Pravin
+              Manpower Solution. We aim to connect job seekers and
+              employers through recruitment and manpower support.
+            </p>
+
+            <div class="hero-buttons">
+
+              <a
+                class="primary-button"
+                href={`mailto:${email}?subject=Job%20Enquiry`}
+              >
+                <span data-i18n="jobButton">Job Enquiry</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+
+              <a
+                class="secondary-button"
+                href={`mailto:${email}?subject=Employer%20Enquiry`}
+                data-i18n="employerButton"
+              >
+                Employer Enquiry
+              </a>
+
+            </div>
+
+            <div class="hero-note">
+              <span class="note-check">✓</span>
+              <span data-i18n="heroNote">
+                A professional connection starts with a conversation.
+              </span>
+            </div>
+
+          </div>
+
+          <!-- RIGHT INFORMATION CARD -->
+          <div class="hero-visual">
+
+            <div class="visual-heading">
+              <span class="visual-icon">TB</span>
+
+              <div>
+                <small data-i18n="cardEyebrow">
+                  OUR PLATFORM
+                </small>
+
+                <h2 data-i18n="cardTitle">
+                  TalentBridge
+                </h2>
+              </div>
+            </div>
+
+            <div class="visual-divider"></div>
+
+            <div class="visual-message">
+              <span class="message-number">01</span>
+
+              <div>
+                <h3 data-i18n="cardHeading">
+                  Building Professional Connections
+                </h3>
+
+                <p data-i18n="cardDescription">
+                  Bringing job seekers and employers closer through
+                  recruitment support.
+                </p>
+              </div>
+            </div>
+
+            <div class="visual-divider"></div>
+
+            <div class="visual-footer">
+              <span data-i18n="poweredBy">POWERED BY</span>
+              <strong>Pravin Manpower Solution</strong>
+            </div>
+
+          </div>
+
+        </div>
+      </section>
+
+      <!-- BUSINESS INFORMATION -->
+      <section class="business-section">
+        <div class="container">
+
+          <div class="section-heading">
+            <span data-i18n="detailsLabel">
+              ORGANISATION DETAILS
+            </span>
+
+            <h2 data-i18n="detailsTitle">
+              Business Information
+            </h2>
+
+            <p data-i18n="detailsDescription">
+              Official contact and organisation information.
+            </p>
+          </div>
+
+          <div class="details-grid">
+
+            <div class="detail-item">
+              <span class="detail-icon">▣</span>
+
+              <div>
+                <small data-i18n="businessNameLabel">
+                  BUSINESS NAME
+                </small>
+
+                <strong>Pravin Manpower Solution</strong>
+              </div>
+            </div>
+
+            <div class="detail-item">
+              <span class="detail-icon">♙</span>
+
+              <div>
+                <small data-i18n="proprietorLabel">
+                  PROPRIETOR
+                </small>
+
+                <strong>Rishikesh Bhuraane</strong>
+              </div>
+            </div>
+
+            <div class="detail-item">
+              <span class="detail-icon">⌖</span>
+
+              <div>
+                <small data-i18n="locationLabel">
+                  LOCATION
+                </small>
+
+                <strong data-i18n="location">
+                  Solapur, Maharashtra
+                </strong>
+              </div>
+            </div>
+
+            <div class="detail-item">
+              <span class="detail-icon">☎</span>
+
+              <div>
+                <small data-i18n="phoneLabel">
+                  CONTACT NUMBER
+                </small>
+
+                <a href={`tel:${phone}`}>
+                  +91 84325 12370
+                </a>
+              </div>
+            </div>
+
+            <div class="detail-item email-item">
+              <span class="detail-icon">✉</span>
+
+              <div>
+                <small data-i18n="emailLabel">
+                  EMAIL ADDRESS
+                </small>
+
+                <a href={`mailto:${email}`}>
+                  {email}
+                </a>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </section>
+
+      <!-- CONTACT CTA -->
+      <section class="contact-section">
+        <div class="container contact-inner">
+
+          <div>
+            <span data-i18n="contactEyebrow">
+              GET IN TOUCH
+            </span>
+
+            <h2 data-i18n="contactTitle">
+              Let's Connect.
+            </h2>
+
+            <p data-i18n="contactDescription">
+              For job-related or employer enquiries, contact
+              Pravin Manpower Solution.
+            </p>
+          </div>
+
+          <div class="contact-buttons">
+
+            <a href={`tel:${phone}`} class="contact-phone">
+              ☎ <span data-i18n="callButton">Call Us</span>
+            </a>
+
+            <a href={`mailto:${email}`} class="contact-email">
+              ✉ <span data-i18n="emailButton">Send Email</span>
+            </a>
+
+          </div>
+
+        </div>
+      </section>
 
       <!-- FOOTER -->
-
       <footer class="footer">
+        <div class="container footer-inner">
 
-        <a class="footer-brand" href="#top">
-          Talent<span>Bridge</span>
-        </a>
+          <div>
+            <strong>TalentBridge</strong>
 
-        <span class="footer-location">
-          Serving candidates and employers in Sangli
-        </span>
+            <p data-i18n="footerText">
+              An online platform representing Pravin Manpower Solution.
+            </p>
+          </div>
 
-        <span class="copyright">
-          © 2026 TalentBridge. All rights reserved.
-        </span>
+          <div class="footer-right">
+            <span data-i18n="privateFooter">
+              Independent Private Recruitment Consultancy
+            </span>
 
+            <small>© 2026 TalentBridge</small>
+          </div>
+
+        </div>
       </footer>
 
     </main>
+
+    <!-- LANGUAGE TRANSLATION -->
+    <script>
+      const translations = {
+        en: {
+          topLabel: "Recruitment & Manpower Services",
+          privateLabel: "Independent Private Consultancy",
+          brandSub: "Connecting Talent With Opportunities",
+          languageLabel: "Select Language",
+          contactButton: "Contact",
+          operatedBy: "OPERATED BY",
+          location: "Solapur, Maharashtra",
+          heroTag: "YOUR CAREER. YOUR OPPORTUNITY.",
+          heroTitle: 'Connecting Talent <span>With Opportunities.</span>',
+          heroDescription: "TalentBridge is a digital platform representing Pravin Manpower Solution. We aim to connect job seekers and employers through recruitment and manpower support.",
+          jobButton: "Job Enquiry",
+          employerButton: "Employer Enquiry",
+          heroNote: "A professional connection starts with a conversation.",
+          cardEyebrow: "OUR PLATFORM",
+          cardTitle: "TalentBridge",
+          cardHeading: "Building Professional Connections",
+          cardDescription: "Bringing job seekers and employers closer through recruitment support.",
+          poweredBy: "POWERED BY",
+          detailsLabel: "ORGANISATION DETAILS",
+          detailsTitle: "Business Information",
+          detailsDescription: "Official contact and organisation information.",
+          businessNameLabel: "BUSINESS NAME",
+          proprietorLabel: "PROPRIETOR",
+          locationLabel: "LOCATION",
+          phoneLabel: "CONTACT NUMBER",
+          emailLabel: "EMAIL ADDRESS",
+          contactEyebrow: "GET IN TOUCH",
+          contactTitle: "Let's Connect.",
+          contactDescription: "For job-related or employer enquiries, contact Pravin Manpower Solution.",
+          callButton: "Call Us",
+          emailButton: "Send Email",
+          footerText: "An online platform representing Pravin Manpower Solution.",
+          privateFooter: "Independent Private Recruitment Consultancy"
+        },
+
+        hi: {
+          topLabel: "भर्ती एवं जनशक्ति सेवाएँ",
+          privateLabel: "स्वतंत्र निजी परामर्श सेवा",
+          brandSub: "प्रतिभा को अवसरों से जोड़ना",
+          languageLabel: "भाषा चुनें",
+          contactButton: "संपर्क करें",
+          operatedBy: "द्वारा संचालित",
+          location: "सोलापुर, महाराष्ट्र",
+          heroTag: "आपका करियर। आपका अवसर।",
+          heroTitle: 'प्रतिभा को जोड़ना <span>अवसरों के साथ।</span>',
+          heroDescription: "TalentBridge एक डिजिटल प्लेटफ़ॉर्म है जो Pravin Manpower Solution का प्रतिनिधित्व करता है। हमारा उद्देश्य भर्ती और जनशक्ति सहायता के माध्यम से नौकरी चाहने वालों और नियोक्ताओं को जोड़ना है।",
+          jobButton: "नौकरी संबंधी पूछताछ",
+          employerButton: "नियोक्ता पूछताछ",
+          heroNote: "एक पेशेवर संबंध बातचीत से शुरू होता है।",
+          cardEyebrow: "हमारा प्लेटफ़ॉर्म",
+          cardTitle: "TalentBridge",
+          cardHeading: "पेशेवर संबंध बनाना",
+          cardDescription: "भर्ती सहायता के माध्यम से नौकरी चाहने वालों और नियोक्ताओं को करीब लाना।",
+          poweredBy: "द्वारा संचालित",
+          detailsLabel: "संस्था का विवरण",
+          detailsTitle: "व्यावसायिक जानकारी",
+          detailsDescription: "संपर्क और संस्था की जानकारी।",
+          businessNameLabel: "व्यवसाय का नाम",
+          proprietorLabel: "मालिक",
+          locationLabel: "स्थान",
+          phoneLabel: "संपर्क नंबर",
+          emailLabel: "ईमेल पता",
+          contactEyebrow: "संपर्क करें",
+          contactTitle: "आइए जुड़ें।",
+          contactDescription: "नौकरी या नियोक्ता संबंधी पूछताछ के लिए Pravin Manpower Solution से संपर्क करें।",
+          callButton: "कॉल करें",
+          emailButton: "ईमेल भेजें",
+          footerText: "Pravin Manpower Solution का प्रतिनिधित्व करने वाला ऑनलाइन प्लेटफ़ॉर्म।",
+          privateFooter: "स्वतंत्र निजी भर्ती परामर्श सेवा"
+        },
+
+        mr: {
+          topLabel: "भरती आणि मनुष्यबळ सेवा",
+          privateLabel: "स्वतंत्र खाजगी सल्लागार सेवा",
+          brandSub: "प्रतिभेला संधींशी जोडणे",
+          languageLabel: "भाषा निवडा",
+          contactButton: "संपर्क",
+          operatedBy: "यांच्या मार्फत संचालित",
+          location: "सोलापूर, महाराष्ट्र",
+          heroTag: "तुमचे करिअर. तुमची संधी.",
+          heroTitle: 'प्रतिभेला जोडूया <span>संधींशी.</span>',
+          heroDescription: "TalentBridge हे Pravin Manpower Solution चे प्रतिनिधित्व करणारे डिजिटल प्लॅटफॉर्म आहे. भरती आणि मनुष्यबळ सहाय्याद्वारे नोकरी शोधणारे उमेदवार आणि नियोक्ते यांना जोडणे हा आमचा उद्देश आहे.",
+          jobButton: "नोकरीविषयक चौकशी",
+          employerButton: "नियोक्ता चौकशी",
+          heroNote: "व्यावसायिक संबंधांची सुरुवात संवादातून होते.",
+          cardEyebrow: "आमचे प्लॅटफॉर्म",
+          cardTitle: "TalentBridge",
+          cardHeading: "व्यावसायिक संबंध निर्माण करणे",
+          cardDescription: "भरती सहाय्याद्वारे उमेदवार आणि नियोक्ते यांना जवळ आणणे.",
+          poweredBy: "यांच्या मार्फत",
+          detailsLabel: "संस्थेची माहिती",
+          detailsTitle: "व्यवसायाची माहिती",
+          detailsDescription: "संपर्क आणि संस्थेची माहिती.",
+          businessNameLabel: "व्यवसायाचे नाव",
+          proprietorLabel: "मालक",
+          locationLabel: "ठिकाण",
+          phoneLabel: "संपर्क क्रमांक",
+          emailLabel: "ईमेल पत्ता",
+          contactEyebrow: "संपर्क साधा",
+          contactTitle: "चला जोडले जाऊया.",
+          contactDescription: "नोकरी किंवा नियोक्त्यांशी संबंधित चौकशीसाठी Pravin Manpower Solution शी संपर्क साधा.",
+          callButton: "कॉल करा",
+          emailButton: "ईमेल पाठवा",
+          footerText: "Pravin Manpower Solution चे प्रतिनिधित्व करणारे ऑनलाइन प्लॅटफॉर्म.",
+          privateFooter: "स्वतंत्र खाजगी भरती सल्लागार सेवा"
+        }
+      };
+
+      const languageSelect = document.getElementById("languageSelect");
+
+      function changeLanguage(language) {
+        const selected = translations[language] || translations.en;
+
+        document.querySelectorAll("[data-i18n]").forEach((element) => {
+          const key = element.dataset.i18n;
+
+          if (selected[key]) {
+            element.innerHTML = selected[key];
+          }
+        });
+
+        document.documentElement.lang = language;
+
+        localStorage.setItem("talentbridge-language", language);
+      }
+
+      const savedLanguage =
+        localStorage.getItem("talentbridge-language") || "en";
+
+      languageSelect.value = savedLanguage;
+      changeLanguage(savedLanguage);
+
+      languageSelect.addEventListener("change", (event) => {
+        changeLanguage(event.target.value);
+      });
+    </script>
+
   </body>
 </html>
